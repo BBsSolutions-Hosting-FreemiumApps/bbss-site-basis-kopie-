@@ -4,6 +4,8 @@ Starter-template voor alle BBs HTML-sites: semantische HTML5, één centraal CSS
 
 Nieuwe site of klant: klik **Use this template** bovenaan en noem de repo naar de site.
 
+![Preview](preview.png)
+
 ## Snelstart
 
 1. Use this template, repo naar de klant of site vernoemen.
